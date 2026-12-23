@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://sriram-sai-ganesh.github.io/sitemap.xml
+Sitemap: https://www.sriram.io/sitemap.xml
